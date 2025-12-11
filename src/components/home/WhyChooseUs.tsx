@@ -25,7 +25,7 @@ const features = [
 
 const WhyChooseUs = () => {
   return (
-    <section className="py-16 md:py-24 bg-card">
+    <section className="py-16 md:py-24 bg-card overflow-hidden">
       <div className="container mx-auto px-4">
         <div className="grid lg:grid-cols-2 gap-12 items-center">
           <div>
@@ -58,7 +58,7 @@ const WhyChooseUs = () => {
             </div>
           </div>
 
-          <div className="relative">
+          <div className="relative p-6">
             <div className="aspect-square bg-gradient-to-br from-secondary/20 to-primary/20 rounded-2xl flex items-center justify-center">
               <div className="w-3/4 h-3/4 bg-primary/5 rounded-xl border border-border flex items-center justify-center">
                 <div className="text-center p-6">
@@ -67,11 +67,11 @@ const WhyChooseUs = () => {
                 </div>
               </div>
             </div>
-            <div className="absolute -bottom-6 -left-6 bg-card p-4 rounded-xl shadow-card border border-border">
+            <div className="absolute bottom-0 left-0 bg-card p-4 rounded-xl shadow-card border border-border">
               <div className="text-2xl font-bold text-secondary">500+</div>
               <p className="text-sm text-muted-foreground">Happy Clients</p>
             </div>
-            <div className="absolute -top-6 -right-6 bg-card p-4 rounded-xl shadow-card border border-border">
+            <div className="absolute top-0 right-0 bg-card p-4 rounded-xl shadow-card border border-border">
               <div className="text-2xl font-bold text-secondary">98%</div>
               <p className="text-sm text-muted-foreground">Satisfaction Rate</p>
             </div>
